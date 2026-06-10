@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Přehled oborů - SŠSE Brno</title>
+    <style>
+        /* Moderní CSS Reset a definice barevné palety */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            color: #333333;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 35px;
+            border-bottom: 3px solid #2b4c7e;
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            color: #2b4c7e;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            color: #666666;
+            font-size: 1.1rem;
+        }
+
+        /* Stylizace responzivní tabulky */
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 15px 18px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        th {
+            background-color: #2b4c7e;
+            color: #ffffff;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+        }
+
+        tr:nth-child(even) td {
+            background-color: #f8fafc;
+        }
+
+        tr:hover td {
+            background-color: #edf2f7;
+            transition: background-color 0.2s ease;
+        }
+
+        /* Barevné odznáčky pro typy oborů */
+        .badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .maturitni { background-color: #e0f2fe; color: #0369a1; }
+        .lyceum { background-color: #fae8ff; color: #a21caf; }
+        .ucebni { background-color: #dcfce7; color: #15803d; }
+        .nastavba { background-color: #fef9c3; color: #a16207; }
+        .dalkove { background-color: #ffe4e6; color: #b91c1c; }
+
+        .duration {
+            font-weight: 600;
+            color: #4a5568;
+            white-space: nowrap;
+        }
+
+        /* Responzivní zobrazení pro malé displeje (mobilní telefony) */
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 15px 10px;
+            }
+            .container {
+                padding: 15px;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+            th, td {
+                padding: 12px 10px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Střední škola strojírenská a elektrotechnická Brno</h1>
+        <p class="subtitle">Kompletní přehled vyučovaných oborů (Maturitní, Učební, Lycea a Dálkové)</p>
+    </header>
+
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>Typ oboru</th>
+                    <th>Název oboru</th>
+                    <th>Délka studia</th>
+                    <th>Stručný popis oboru</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="badge maturitni">Maturitní</span></td>
+                    <td><strong>Mechanik elektrotechnik s Elektromechanikem pro zařízení a přístroje</strong></td>
+                    <td class="duration">4 roky (Denní)</td>
+                    <td>Unikátní propojení studia digitální elektroniky a mikroprocesorů, kde žák získává ve 3. ročníku výuční list a ve 4. ročníku maturitu.</td>
+                </tr>
+                <tr>
+                    <td><span class="badge maturitni">Maturitní</span></td>
+                    <td><strong>Mechanik elektrotechnik s Elektrikářem silnoproud</strong></td>
+                    <td class="duration">4 roky (Denní)</td>
+                    <td>Komplexní obor se zaměřením na inteligentní elektroinstalace a moderní technologie, zakončený výučním listem i maturitní zkouškou.</td>
+                </tr>
+                <tr>
+                    <td><span class="badge maturitni">Maturitní</span></td>
+                    <td><strong>Mechanik seřizovač s Elektromechanikem pro zařízení a přístroje</strong></td>
+                    <td class="duration">4 roky (Denní)</td>
+                    <td>Atraktivní obor kombinující pokročilé strojírenství a údržbu automatizovaných průmyslových linek s výučním listem a maturitou.</td>
+                </tr>
+                <tr>
+                    <td><span class="badge maturitni">Maturitní</span></td>
+                    <td><strong>Mechanik seřizovač s Obráběčem kovů</strong></td>
+                    <td class="duration">4 roky (Denní)</td>
+                    <td>Příprava specialistů pro programování a obsluhu moderních CNC obráběcích strojů s využitím CAD/CAM softwarů a 3D tisku.</td>
+                </tr>
+                <tr>
+                    <td><span class="badge maturitni">Maturitní</span></td>
+                    <td><strong>Elektrotechnika – Informační technologie</strong></td>
+                    <td class="duration">4 roky (Denní)</td>
+                    <td>Moderní obor zaměřený na sestavování počítačů, správu sítí a základy programování, s bonusem získání elektro certifikace.</td>
+                </tr>
+
+                <tr>
+                    <td><span class="badge lyceum">Lyceum</span></td>
+                    <td><strong>Technické lyceum</strong></td>
+                    <td class="duration">4 roky (Denní)</td>
+                    <td>Odborné technické studium s vyšším podílem všeobecného vzdělávání, rozvíjející programování, webový design a CAD systémy jako ideální příprava na vysokou školu.</td>
+                </tr>
+
+                <tr>
+                    <td><span class="badge ucebni">Učební</span></td>
+                    <td><strong>Strojní mechanik</strong></td>
+                    <td class="duration">3 roky (Denní)</td>
+                    <td>Tradiční a žádané praktické studium zaměřené na montáž, opravy a údržbu strojírenských strojů a zařízení.</td>
+                </tr>
+                <tr>
+                    <td><span class="badge ucebni">Učební</span></td>
+                    <td><strong>Nástrojař – CNC obrábění</strong></td>
+                    <td class="duration">3 roky (Denní)</td>
+                    <td>Vysoce specializovaný učební obor cílící na přesnou výrobu forem, přípravků a programování CNC technologií.</td>
+                </tr>
+                <tr>
+                    <td><span class="badge ucebni">Učební</span></td>
+                    <td><strong>Elektrikář – silnoproud (přípojky a rozvody NN)</strong></td>
+                    <td class="duration">3 roky (Denní)</td>
+                    <td>Praktický obor zaměřený na montáže, elektroinstalace a servis silnoproudých rozvodů v moderních laboratořích a dílnách.</td>
+                </tr>
+                <tr>
+                    <td><span class="badge ucebni">Učební</span></td>
+                    <td><strong>Elektrikář – silnoproud (výroba el. energie a fotovoltaika)</strong></td>
+                    <td class="duration">3 roky (Denní)</td>
+                    <td>Moderní elektrotechnický obor reflektující trendy v energetice s důrazem na obnovitelné zdroje a instalaci fotovoltaických systémů.</td>
+                </tr>
+                <tr>
+                    <td><span class="badge ucebni">Učební</span></td>
+                    <td><strong>Elektromechanik pro zařízení a přístroje</strong></td>
+                    <td class="duration">3 roky (Denní)</td>
+                    <td>Příprava odborníků pro mechanické sestavování, oživování a opravy elektronických a automatizačních přístrojů.</td>
+                </tr>
+
+                <tr>
+                    <td><span class="badge nastavba">Nástavba</span></td>
+                    <td><strong>Provozní elektrotechnika</strong></td>
+                    <td class="duration">2 roky (Denní)</td>
+                    <td>Nástavbové studium určené pro absolventy tříletých elektro oborů, které rozšiřuje znalosti o technicko-ekonomickou složku a vede k získání maturity.</td>
+                </tr>
+
+                <tr>
+                    <td><span class="badge dalkove">Dálkové</span></td>
+                    <td><strong>Elektrikář – silnoproud (zkrácené dálkové)</strong></td>
+                    <td class="duration">2 roky (Dálkové)</td>
+                    <td>Zkrácená dálková forma studia složená výhradně z odborných předmětů a výcviku, určená pro uchazeče s jiným středoškolským vzděláním.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
